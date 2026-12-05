@@ -28,7 +28,7 @@
 		margin: 0;
 		width:100%;
 		height: 100%;
-		background-color: rgba(255, 218, 130, 0.83);
+		background-color: rgb(255, 255, 255);
 		overflow: hidden;
 		display: flex;
 		flex-direction: column;
@@ -864,7 +864,7 @@ class My_Canvas {
 			padding: 2em 0;
 			gap: 20px 70px;
 			list-style-type: none;
-			background: #fff7b1cb;
+			background: #ffffff;
 			display: flex;
 			flex-direction: row;
 			width: 100%;
@@ -893,7 +893,7 @@ class My_Canvas {
 					src="accueil/Accueil.jpg"
 					alt=""
 					style="
-						max-height: 500;
+						max-height: 800;
 						max-width: 100%;
 					"
 				>
@@ -922,8 +922,8 @@ class My_Canvas {
 									id="espaceDeviLogo"
 									alt=""
 									style='
-										max-width: 22em;
-										max-height: 22em;
+										max-width: 15em;
+										max-height: 15em;
 										display: block;
 										margin-left: auto;
 										margin-right: auto;
@@ -932,7 +932,7 @@ class My_Canvas {
 							</div>
 						</td>
 						<script>
-							{
+							if(false) {
 								const logo = document.getElementById('espaceDeviLogo')
 								const parent = logo.parentElement
 								const stacked_container = new HTML_Stacked_Elements_Container(
@@ -960,7 +960,6 @@ class My_Canvas {
 								"
 							>
 								<div
-									class = "ma_deco"
 									style='
 										text-align: left;
 										max-width: 400;
@@ -987,7 +986,7 @@ class My_Canvas {
 								
 
 
-								{
+								if(false) {
 									const div = document.getElementById('canvas_frame_support')
 									const stacked_container = new HTML_Stacked_Elements_Container(
 										div
@@ -1020,7 +1019,7 @@ class My_Canvas {
 		style="
 			text-align: left;
 			padding: 2em;
-			background-color: #fff7b1cb;
+			background-color: #ffffff;
 			box-shadow: 0 1px 10px 0px orange;
 			line-height: 1.5em;
 		"
@@ -3839,6 +3838,18 @@ class My_Canvas {
 			padding: 40px;
 		"
 	>
+		<img
+				src="contact/unnamed.jpg"
+				loading="lazy"
+				class="ma_deco"
+				alt=""
+				style="
+					width: 80%;
+					padding: 20px;
+					margin: auto;
+				"
+			>
+
 		<a href="mailto:basialepape@gmail.com"
 			style="
 				padding: 20px;
@@ -3856,6 +3867,9 @@ class My_Canvas {
 		>
 			06 79 10 25 72
 		</bold>
+
+
+		
 
 
 		<a
@@ -3888,17 +3902,7 @@ class My_Canvas {
 				gap: 20px;
 			"
 		>
-			<img
-				src="contact/unnamed.jpg"
-				loading="lazy"
-				class="ma_deco"
-				alt=""
-				style="
-					width: 80%;
-					padding: 20px;
-					margin: auto;
-				"
-			>
+			
 
 			<style>
 				#map { height: 300px; width: 300px; }
